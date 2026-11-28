@@ -1,0 +1,69 @@
+{
+  "name": "raven",
+  "version": "1.0.0",
+  "description": "Raven — newsletter sender for macOS",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test 'test/*.test.js'",
+    "dist": "electron-builder --mac"
+  },
+  "build": {
+    "appId": "app.raven.mail",
+    "productName": "Raven",
+    "directories": {
+      "output": "dist"
+    },
+    "mac": {
+      "category": "public.app-category.productivity",
+      "identity": null,
+      "icon": "build/icon.icns",
+      "target": [
+        {
+          "target": "dir",
+          "arch": [
+            "arm64"
+          ]
+        },
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64"
+          ]
+        }
+      ]
+    },
+    "dmg": {
+      "writeUpdateInfo": false
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**",
+      "index.html",
+      "renderer/**",
+      "styles.css",
+      "node_modules/grapesjs/**",
+      "node_modules/grapesjs-preset-newsletter/**",
+      "node_modules/xlsx/**",
+      "node_modules/basic-ftp/**"
+    ],
+    "asarUnpack": [
+      "**/node_modules/better-sqlite3/**"
+    ]
+  },
+  "dependencies": {
+    "basic-ftp": "^6.0.1",
+    "better-sqlite3": "^11.0.0",
+    "grapesjs": "^0.21.0",
+    "grapesjs-preset-newsletter": "^1.0.2",
+    "nodemailer": "^6.9.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@electron/rebuild": "^3.6.0",
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "license": "MIT"
+}

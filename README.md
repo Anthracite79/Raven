@@ -4,6 +4,8 @@
 <p align="center"><b>Send newsletters from your Mac, with no monthly bill.</b></p>
 <p align="center">Free · Open source (MIT) · macOS</p>
 
+<p align="center"><img src="brand/screenshot.png" width="760" alt="Screenshot"></p>
+
 Raven is a desktop newsletter sender: the parts of Mailchimp a small sender actually uses, running on your Mac and delivering through an email account you already have. Your contacts live in a local database, and the app never phones home.
 
 ## Who it's for
